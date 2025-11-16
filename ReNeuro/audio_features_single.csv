@@ -1,2 +1,0 @@
-file,duration,mean_amp,max_amp,min_amp,std_amp,rms_mean,rms_std,f0_mean,f0_std,spectral_centroid,spectral_flatness,tremor_power,pause_ratio
-slurry_simple.wav,13.792879818594104,0.029067943,0.4774475,0.0,0.047527056,0.036705915,0.03012862,220.75377765725017,73.04329096949644,2459.970286893206,0.006460618,,0.10775877658787435
